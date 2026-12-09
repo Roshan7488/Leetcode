@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Roshan7488/Leetcode/tree/master/0001-two-sum) |
+| [0031-next-permutation](https://github.com/Roshan7488/Leetcode/tree/master/0031-next-permutation) |
 | [0053-maximum-subarray](https://github.com/Roshan7488/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Roshan7488/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Roshan7488/Leetcode/tree/master/0075-sort-colors) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Two Pointers
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Roshan7488/Leetcode/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/Roshan7488/Leetcode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Roshan7488/Leetcode/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Roshan7488/Leetcode/tree/master/0141-linked-list-cycle) |
