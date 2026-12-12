@@ -483,4 +483,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Roshan7488/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/Roshan7488/Leetcode/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
