@@ -490,4 +490,5 @@ A collection of LeetCode questions to ace the coding interview!
 | [0181-employees-earning-more-than-their-managers](https://github.com/Roshan7488/Leetcode/tree/master/0181-employees-earning-more-than-their-managers) |
 | [0182-duplicate-emails](https://github.com/Roshan7488/Leetcode/tree/master/0182-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/Roshan7488/Leetcode/tree/master/0511-game-play-analysis-i) |
+| [0577-employee-bonus](https://github.com/Roshan7488/Leetcode/tree/master/0577-employee-bonus) |
 <!---LeetCode Topics End-->
