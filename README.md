@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0007-reverse-integer](https://github.com/Roshan7488/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Roshan7488/Leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/Roshan7488/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Roshan7488/Leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Roshan7488/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/Roshan7488/Leetcode/tree/master/0224-basic-calculator) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0001-two-sum](https://github.com/Roshan7488/Leetcode/tree/master/0001-two-sum) |
 | [0031-next-permutation](https://github.com/Roshan7488/Leetcode/tree/master/0031-next-permutation) |
+| [0048-rotate-image](https://github.com/Roshan7488/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Roshan7488/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Roshan7488/Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/Roshan7488/Leetcode/tree/master/0073-set-matrix-zeroes) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Roshan7488/Leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/Roshan7488/Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/Roshan7488/Leetcode/tree/master/0200-number-of-islands) |
 ## Monotonic Stack
