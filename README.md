@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/Roshan7488/Leetcode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Roshan7488/Leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Roshan7488/Leetcode/tree/master/0200-number-of-islands) |
+| [0229-majority-element-ii](https://github.com/Roshan7488/Leetcode/tree/master/0229-majority-element-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Roshan7488/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0456-132-pattern](https://github.com/Roshan7488/Leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Roshan7488/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0142-linked-list-cycle-ii](https://github.com/Roshan7488/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Roshan7488/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Roshan7488/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Roshan7488/Leetcode/tree/master/0229-majority-element-ii) |
 | [0496-next-greater-element-i](https://github.com/Roshan7488/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Roshan7488/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/Roshan7488/Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0075-sort-colors](https://github.com/Roshan7488/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Roshan7488/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Roshan7488/Leetcode/tree/master/0229-majority-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Roshan7488/Leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0769-max-chunks-to-make-sorted](https://github.com/Roshan7488/Leetcode/tree/master/0769-max-chunks-to-make-sorted) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Roshan7488/Leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
@@ -483,10 +486,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Roshan7488/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Roshan7488/Leetcode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Roshan7488/Leetcode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Roshan7488/Leetcode/tree/master/0229-majority-element-ii) |
 ## Simulation
 |  |
 | ------- |
