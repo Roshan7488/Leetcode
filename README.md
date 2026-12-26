@@ -505,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0511-game-play-analysis-i](https://github.com/Roshan7488/Leetcode/tree/master/0511-game-play-analysis-i) |
 | [0577-employee-bonus](https://github.com/Roshan7488/Leetcode/tree/master/0577-employee-bonus) |
 | [0607-sales-person](https://github.com/Roshan7488/Leetcode/tree/master/0607-sales-person) |
+| [0627-swap-sex-of-employees](https://github.com/Roshan7488/Leetcode/tree/master/0627-swap-sex-of-employees) |
 ## Union-Find
 |  |
 | ------- |
